@@ -1,5 +1,5 @@
 // ---- CONFIG: paste from Supabase > Project Settings > API ----
-const CFG = { url: 'https://ejyigquhxmkrvrvjwjuw.supabase.com', key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVqeWlncXVoeG1rcnZydmp3anV3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY1OTQyMDYsImV4cCI6MjExMjE3MDIwNn0.KkoHxHjS35RkoCODJDtEjjH8qup5_HtqIf7fJRt-gg0' };
+const CFG = { url: 'https://ejyigquhxmkrvrvjwjuw.supabase.co', key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVqeWlncXVoeG1rcnZydmp3anV3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY1OTQyMDYsImV4cCI6MjExMjE3MDIwNn0.KkoHxHjS35RkoCODJDtEjjH8qup5_HtqIf7fJRt-gg0' };
 const sb = supabase.createClient(CFG.url, CFG.key);
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -78,7 +78,7 @@ async function workout(profile) {
 
   let wod;
   try {
-    const r = await fetch(`${CFG.url}/functions/v1/get_wod?date=${yymmdd()}`,
+    const r = await fetch(`${CFG.url}/functions/v1/get-wod?date=${yymmdd()}`,
       { headers: { apikey: CFG.key, Authorization: 'Bearer ' + CFG.key } });
     wod = await r.json();
     if (!r.ok) throw new Error(wod.error);
