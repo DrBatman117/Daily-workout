@@ -1,5 +1,5 @@
 // ---- CONFIG: paste from Supabase > Project Settings > API ----
-const CFG = { url: 'https://ejyigquhxmkrvrvjwjuw.supabase.co', key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVqeWlncXVoeG1rcnZydmp3anV3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY1OTQyMDYsImV4cCI6MjExMjE3MDIwNn0.KkoHxHjS35RkoCODJDtEjjH8qup5_HtqIf7fJRt-gg0' };
+const CFG = { url: 'https://ejyigquhxmkrvrvjwjuw.supabase.com', key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVqeWlncXVoeG1rcnZydmp3anV3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY1OTQyMDYsImV4cCI6MjExMjE3MDIwNn0.KkoHxHjS35RkoCODJDtEjjH8qup5_HtqIf7fJRt-gg0' };
 const sb = supabase.createClient(CFG.url, CFG.key);
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
