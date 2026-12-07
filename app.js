@@ -78,7 +78,7 @@ async function workout(profile) {
 
   let wod;
   try {
-    const r = await fetch(`${CFG.url}/functions/v1/get-wod?date=${yymmdd()}`,
+    const r = await fetch(`${CFG.url}/functions/v1/get_wod?date=${yymmdd()}`,
       { headers: { apikey: CFG.key, Authorization: 'Bearer ' + CFG.key } });
     wod = await r.json();
     if (!r.ok) throw new Error(wod.error);
